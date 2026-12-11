@@ -40,7 +40,7 @@ Fitur `duration` (durasi panggilan) sengaja dikeluarkan karena nilainya baru dik
 
 ### Opsi 2: Lokal
 ```bash
-git clone https://github.com/<username>/bank-deposit-dashboard.git
+git clone https://github.com/<fitriindah28>/bank-deposit-dashboard.git
 cd bank-deposit-dashboard
 pip install -r requirements.txt
 python app.py
@@ -76,4 +76,4 @@ Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the s
 
 Prediksi hanya untuk tujuan pembelajaran, bukan keputusan resmi bank atau rekomendasi keuangan.
 
-**Penulis:** [Nama] — [NIM]
+**Penulis:** Fitri Indah Wahyuni — 12010223140065
